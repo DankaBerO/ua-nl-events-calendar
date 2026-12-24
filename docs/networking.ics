@@ -2,13 +2,40 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
+DESCRIPTION:Source: ExpatInfoHolland – Networking Events\nhttps://leidseschouwburg-stadsgehoorzaal.nl/cafe-caat/agenda/
+DTEND:20261225T000000Z
+LOCATION:Stadsgehoorzaal
+DTSTART:20261224T230000Z
+SUMMARY:VrijMiBo Friday Afternoon Drinks (NETWORKING) — Leiden
+UID:f108f647-e22a-4e50-919a-6541b0480dd2@f108.org
+URL:https://leidseschouwburg-stadsgehoorzaal.nl/cafe-caat/agenda/
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Source: ExpatInfoHolland – Networking Events\nhttps://www.awcthehague.org/site/calendar/
+DTEND:20261202T000000Z
+LOCATION:AWC Clubhouse
+DTSTART:20261201T230000Z
+SUMMARY:(NETWORKING) — The Hague
+UID:609bfc8a-ffb1-4304-a47d-edd2ee4473cb@609b.org
+URL:https://www.awcthehague.org/site/calendar/
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Source: ExpatInfoHolland – Networking Events\nhttps://iwcrotterdam.com/monthly-meeting/
 DTEND:20261202T000000Z
 LOCATION:Fonteinkerk
 DTSTART:20261201T230000Z
 SUMMARY:(NETWORKING) — Rotterdam
-UID:e6d04050-f266-4726-9d30-f066031f96bb@e6d0.org
+UID:4970fa56-af5f-41a7-8a4f-b5f1f34c028a@4970.org
 URL:https://iwcrotterdam.com/monthly-meeting/
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Source: ExpatInfoHolland – Networking Events\nhttps://www.eventbrite.co.uk/e/monday-morning-coffee-tickets-1490999903849?viewDetails=true
+DTEND:20261228T000000Z
+LOCATION:The Social Hub
+DTSTART:20261227T230000Z
+SUMMARY:Monday Morning Coffee (NETWORKING) — The Hague
+UID:f6107b97-c91d-4d75-9724-df10aeb594b9@f610.org
+URL:https://www.eventbrite.co.uk/e/monday-morning-coffee-tickets-1490999903849?viewDetails=true
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Source: ExpatInfoHolland – Networking Events\nhttps://www.eventbrite.co.uk/e/monday-morning-drink-tickets-1997979660950
@@ -16,7 +43,7 @@ DTEND:20261228T000000Z
 LOCATION:The Social Hub
 DTSTART:20261227T230000Z
 SUMMARY:Monday Morning Drink (NETWORKING) — Eindhoven
-UID:e9b1c6b3-65e8-43fc-8eac-aa1673b5a273@e9b1.org
+UID:4522d84e-cf46-4401-8073-1acb5337accd@4522.org
 URL:https://www.eventbrite.co.uk/e/monday-morning-drink-tickets-1997979660950
 END:VEVENT
 BEGIN:VEVENT
@@ -25,35 +52,8 @@ DTEND:20261201T000000Z
 LOCATION:Amsterdam
 DTSTART:20261130T230000Z
 SUMMARY:American Women’s Club of Amsterdam (NETWORKING) — Amsterdam
-UID:cd011997-8508-41a6-b5df-b405e2be8e7b@cd01.org
+UID:6b1d05f1-c7c1-4862-b7c5-1664b0838676@6b1d.org
 URL:https://awca.nl/
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Source: ExpatInfoHolland – Networking Events\nhttps://leidseschouwburg-stadsgehoorzaal.nl/cafe-caat/agenda/
-DTEND:20261225T000000Z
-LOCATION:Stadsgehoorzaal
-DTSTART:20261224T230000Z
-SUMMARY:VrijMiBo Friday Afternoon Drinks (NETWORKING) — Leiden
-UID:325f2083-2c8a-496e-b851-fe5bcd9dd2a8@325f.org
-URL:https://leidseschouwburg-stadsgehoorzaal.nl/cafe-caat/agenda/
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Source: ExpatInfoHolland – Networking Events\nhttps://www.eventbrite.co.uk/e/monday-morning-coffee-tickets-1490999903849?viewDetails=true
-DTEND:20261228T000000Z
-LOCATION:The Social Hub
-DTSTART:20261227T230000Z
-SUMMARY:Monday Morning Coffee (NETWORKING) — The Hague
-UID:583bd933-193a-48a6-8fde-288961d5d046@583b.org
-URL:https://www.eventbrite.co.uk/e/monday-morning-coffee-tickets-1490999903849?viewDetails=true
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Source: ExpatInfoHolland – Networking Events\nhttps://www.awcthehague.org/site/calendar/
-DTEND:20261202T000000Z
-LOCATION:AWC Clubhouse
-DTSTART:20261201T230000Z
-SUMMARY:(NETWORKING) — The Hague
-UID:de305220-b8fd-42cd-858e-9707380b8ec3@de30.org
-URL:https://www.awcthehague.org/site/calendar/
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Source: ExpatInfoHolland – Networking Events\nhttps://aabc.nl/upcoming-AABC-events
@@ -61,7 +61,7 @@ DTEND:20270113T000000Z
 LOCATION:Ruby Emma Hotel
 DTSTART:20270112T230000Z
 SUMMARY:(NETWORKING/ BUSINESS) — Amsterdam
-UID:2fdb0e8e-dc9a-4a5d-8ae6-df620dbbfc1f@2fdb.org
+UID:d0a2b27c-be72-4e0a-9db2-5e4ecc8e3599@d0a2.org
 URL:https://aabc.nl/upcoming-AABC-events
 END:VEVENT
 END:VCALENDAR
