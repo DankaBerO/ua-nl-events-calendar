@@ -2,21 +2,12 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Source: ExpatInfoHolland – Networking Events\nhttps://iwcrotterdam.com/monthly-meeting/
-DTEND:20261202T000000Z
-LOCATION:Fonteinkerk
-DTSTART:20261201T230000Z
-SUMMARY:(NETWORKING) — Rotterdam
-UID:724e3b6a-77ed-4357-b9fb-86849476094d@724e.org
-URL:https://iwcrotterdam.com/monthly-meeting/
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Source: ExpatInfoHolland – Networking Events\nhttps://www.eventbrite.co.uk/e/monday-morning-coffee-tickets-1490999903849?viewDetails=true
 DTEND:20261228T000000Z
 LOCATION:The Social Hub
 DTSTART:20261227T230000Z
 SUMMARY:Monday Morning Coffee (NETWORKING) — The Hague
-UID:ff6571dd-2194-47c2-9efd-d420ed4a747f@ff65.org
+UID:d6103626-9046-4164-8312-328b124b2f3d@d610.org
 URL:https://www.eventbrite.co.uk/e/monday-morning-coffee-tickets-1490999903849?viewDetails=true
 END:VEVENT
 BEGIN:VEVENT
@@ -25,35 +16,17 @@ DTEND:20261201T000000Z
 LOCATION:Amsterdam
 DTSTART:20261130T230000Z
 SUMMARY:American Women’s Club of Amsterdam (NETWORKING) — Amsterdam
-UID:5b6c60ac-8de0-4d6e-ad72-6c876f76381f@5b6c.org
+UID:1c3506aa-83f4-4212-b303-d4044bfe16ad@1c35.org
 URL:https://awca.nl/
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Source: ExpatInfoHolland – Networking Events\nhttps://aabc.nl/upcoming-AABC-events
-DTEND:20270113T000000Z
-LOCATION:Ruby Emma Hotel
-DTSTART:20270112T230000Z
-SUMMARY:(NETWORKING/ BUSINESS) — Amsterdam
-UID:acbe444b-8abf-440f-84d3-7177593d0e4e@acbe.org
-URL:https://aabc.nl/upcoming-AABC-events
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Source: ExpatInfoHolland – Networking Events\nhttps://leidseschouwburg-stadsgehoorzaal.nl/cafe-caat/agenda/
-DTEND:20270101T000000Z
-LOCATION:Stadsgehoorzaal
-DTSTART:20261231T230000Z
-SUMMARY:VrijMiBo Friday Afternoon Drinks (NETWORKING) — Leiden
-UID:4170bc99-9193-4699-9f78-6ac13d8ba94b@4170.org
-URL:https://leidseschouwburg-stadsgehoorzaal.nl/cafe-caat/agenda/
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Source: ExpatInfoHolland – Networking Events\nhttps://www.awcthehague.org/site/calendar/
+DESCRIPTION:Source: ExpatInfoHolland – Networking Events\nhttps://iwcrotterdam.com/monthly-meeting/
 DTEND:20261202T000000Z
-LOCATION:AWC Clubhouse
+LOCATION:Fonteinkerk
 DTSTART:20261201T230000Z
-SUMMARY:(NETWORKING) — The Hague
-UID:36c17405-bce2-4236-ab53-2dcf093c42bd@36c1.org
-URL:https://www.awcthehague.org/site/calendar/
+SUMMARY:(NETWORKING) — Rotterdam
+UID:3476ef4f-c893-45ae-be8a-a21c5e73b18e@3476.org
+URL:https://iwcrotterdam.com/monthly-meeting/
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Source: ExpatInfoHolland – Networking Events\nhttps://www.eventbrite.co.uk/e/monday-morning-drink-tickets-1997979660950
@@ -61,7 +34,34 @@ DTEND:20261228T000000Z
 LOCATION:The Social Hub
 DTSTART:20261227T230000Z
 SUMMARY:Monday Morning Drink (NETWORKING) — Eindhoven
-UID:9d494aaf-3574-47f4-a896-fe47717484a2@9d49.org
+UID:7984b668-0d36-4144-b9cc-8cb6060c5eb1@7984.org
 URL:https://www.eventbrite.co.uk/e/monday-morning-drink-tickets-1997979660950
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Source: ExpatInfoHolland – Networking Events\nhttps://leidseschouwburg-stadsgehoorzaal.nl/cafe-caat/agenda/
+DTEND:20270101T000000Z
+LOCATION:Stadsgehoorzaal
+DTSTART:20261231T230000Z
+SUMMARY:VrijMiBo Friday Afternoon Drinks (NETWORKING) — Leiden
+UID:7d0a1c65-2b2c-4c6e-a914-597d3be1cdc2@7d0a.org
+URL:https://leidseschouwburg-stadsgehoorzaal.nl/cafe-caat/agenda/
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Source: ExpatInfoHolland – Networking Events\nhttps://aabc.nl/upcoming-AABC-events
+DTEND:20270113T000000Z
+LOCATION:Ruby Emma Hotel
+DTSTART:20270112T230000Z
+SUMMARY:(NETWORKING/ BUSINESS) — Amsterdam
+UID:d978b45c-facb-4f3c-b5a1-60498d2f2ae5@d978.org
+URL:https://aabc.nl/upcoming-AABC-events
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Source: ExpatInfoHolland – Networking Events\nhttps://www.awcthehague.org/site/calendar/
+DTEND:20261202T000000Z
+LOCATION:AWC Clubhouse
+DTSTART:20261201T230000Z
+SUMMARY:(NETWORKING) — The Hague
+UID:32860098-964c-4fc4-95ba-5132b72896e3@3286.org
+URL:https://www.awcthehague.org/site/calendar/
 END:VEVENT
 END:VCALENDAR
