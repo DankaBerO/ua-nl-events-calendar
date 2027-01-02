@@ -2,13 +2,22 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Source: ExpatInfoHolland – Workshops & Training\nhttps://toastmasters.nl/en/tm-clubs/breda-international-toastmasters
-DTEND:20270401T230000Z
-LOCATION:Lutheran Church
-DTSTART:20270401T220000Z
-SUMMARY:Breda International Toastmasters (MEETING) — Breda
-UID:513f5cc1-460f-4753-8d08-d02b941458dd@513f.org
-URL:https://toastmasters.nl/en/tm-clubs/breda-international-toastmasters
+DESCRIPTION:Source: ExpatInfoHolland – Workshops & Training\nhttps://theartssociety.org/events/lecture-admiral-de-ruyter-admiral-europe
+DTEND:20270112T000000Z
+LOCATION:Pastoral Centre
+DTSTART:20270111T230000Z
+SUMMARY:Admiral De Ruiter: Admiral of Europe (LECTURE) — The Hague
+UID:8eaebbcf-d903-4aca-838c-82e2be4449c6@8eae.org
+URL:https://theartssociety.org/events/lecture-admiral-de-ruyter-admiral-europe
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Source: ExpatInfoHolland – Workshops & Training\nhttps://tmclub.eu/portal.php?c=312
+DTEND:20270108T000000Z
+LOCATION:Florin
+DTSTART:20270107T230000Z
+SUMMARY:Utrecht Toastmasters (MEETING) — Utrecht
+UID:1a8ab891-5ef7-44e3-a668-beaa143ad083@1a8a.org
+URL:https://tmclub.eu/portal.php?c=312
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Source: ExpatInfoHolland – Workshops & Training\nhttps://toastmasters.nl/en/tm-clubs/u-speak
@@ -16,8 +25,152 @@ DTEND:20270301T000000Z
 LOCATION:Florin
 DTSTART:20270228T230000Z
 SUMMARY:U-Speak! Toastmasters (MEETING) — Utrecht
-UID:2c574ee5-7ec1-4792-9891-5e79d1ec0256@2c57.org
+UID:b5426ebb-281b-49e5-8c3d-d64eb7311bba@b542.org
 URL:https://toastmasters.nl/en/tm-clubs/u-speak
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Source: ExpatInfoHolland – Workshops & Training\nhttps://www.heinendelftsblauw.com/workshops
+DTEND:20270103T000000Z
+LOCATION:Muntplein Hippolytusbuurt 3
+DTSTART:20270102T230000Z
+SUMMARY:Heinen Delft Blue: Paint Your Own Tile (WORKSHOP) — Amsterdam Delft
+UID:b4a928d9-065b-4267-bb15-657d7aa1b7fb@b4a9.org
+URL:https://www.heinendelftsblauw.com/workshops
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Source: ExpatInfoHolland – Workshops & Training\nhttps://theartssociety.org/events/lecture-cracking-glass
+DTEND:20270510T230000Z
+LOCATION:Pastoral Centre
+DTSTART:20270510T220000Z
+SUMMARY:Cracking Glass (LECTURE) — The Hague
+UID:0ba78490-3738-4c4b-8881-953094c895ad@0ba7.org
+URL:https://theartssociety.org/events/lecture-cracking-glass
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Source: ExpatInfoHolland – Workshops & Training\nhttps://toastmasters.nl/en/tm-clubs/amsterdam-toastmasters-club
+DTEND:20270401T230000Z
+LOCATION:Amsterdam
+DTSTART:20270401T220000Z
+SUMMARY:Amsterdam Toastmasters (MEETING) — Amsterdam
+UID:6c22c072-a03c-4f98-8439-1463decfa29c@6c22.org
+URL:https://toastmasters.nl/en/tm-clubs/amsterdam-toastmasters-club
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Source: ExpatInfoHolland – Workshops & Training\nhttps://theartssociety.org/events/lecture-artists-illness-and-creativity
+DTEND:20270209T000000Z
+LOCATION:Pastoral Centre
+DTSTART:20270208T230000Z
+SUMMARY:Artist’s Illness and Creativity (LECTURE) — The Hague
+UID:7ca33786-34ba-4f93-8ed6-00b65e7e33f9@7ca3.org
+URL:https://theartssociety.org/events/lecture-artists-illness-and-creativity
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Source: ExpatInfoHolland – Workshops & Training\nhttps://bijderoos.nl/webshop/bake-those-buns/
+DTEND:20270102T000000Z
+LOCATION:Bij de Roos
+DTSTART:20270101T230000Z
+SUMMARY:Bake Those Buns (WORKSHOP) — Delft
+UID:6e0250fc-8cff-41cc-9528-50feaeaecfaa@6e02.org
+URL:https://bijderoos.nl/webshop/bake-those-buns/
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Source: ExpatInfoHolland – Workshops & Training\nhttps://toastmasters.nl/en/tm-clubs/rotterdam-toastmasters
+DTEND:20050401T230000Z
+LOCATION:Nivon
+DTSTART:20050401T220000Z
+SUMMARY:Rotterdam Toastmasters (MEETING) — Rotterdam
+UID:582d7098-9f63-4f90-9dbd-451b85d14c8f@582d.org
+URL:https://toastmasters.nl/en/tm-clubs/rotterdam-toastmasters
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Source: ExpatInfoHolland – Workshops & Training\nhttps://access-nl.org/volunteering-for-access/info-morning-dates/
+DTEND:20270202T000000Z
+LOCATION:ACCESS
+DTSTART:20270201T230000Z
+SUMMARY:(INFORMATION SESSION) — The Hague
+UID:c205d06a-a718-4217-a9cf-7cd90835d8d9@c205.org
+URL:https://access-nl.org/volunteering-for-access/info-morning-dates/
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Source: ExpatInfoHolland – Workshops & Training\nhttps://toastmasters.nl/en/tm-clubs/leiden-toastmasters
+DTEND:20270401T230000Z
+LOCATION:Dorpcentrum
+DTSTART:20270401T220000Z
+SUMMARY:Leiden Toastmasters (MEETING) — Oegstgeest
+UID:f77aa734-d2fe-41de-995f-25e64455ac93@f77a.org
+URL:https://toastmasters.nl/en/tm-clubs/leiden-toastmasters
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Source: ExpatInfoHolland – Workshops & Training\nhttps://access-nl.org/childbirth-courses/dates-locations/
+DTEND:20270102T000000Z
+LOCATION:Verloskundigen The Estate Landhuis in de Stad Funtazia
+DTSTART:20270101T230000Z
+SUMMARY:(CLASS / COURSE) — Amsterdam The Hague Utrecht Rotterdam
+UID:512bc9fd-411c-4eb8-9681-59ab2f7d3bc3@512b.org
+URL:https://access-nl.org/childbirth-courses/dates-locations/
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Source: ExpatInfoHolland – Workshops & Training\nhttps://www.modeworkshops.nl/english/ongoing-sewing-classes
+DTEND:20270105T000000Z
+LOCATION:Tessuti Stoffen & Zo
+DTSTART:20270104T230000Z
+SUMMARY:Sewing Classes (CLASS) — The Hague
+UID:5bba1170-0099-4282-b2bd-4810b1b120f0@5bba.org
+URL:https://www.modeworkshops.nl/english/ongoing-sewing-classes
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Source: ExpatInfoHolland – Workshops & Training\nhttps://toastmasters.nl/en/tm-clubs/amstelveen
+DTEND:20270401T230000Z
+LOCATION:Stadsplein 99
+DTSTART:20270401T220000Z
+SUMMARY:Amstelveen Toastmasters (MEETING) — Amstelveen
+UID:227cedb3-03e4-4d80-9cae-7b02afcac11b@227c.org
+URL:https://toastmasters.nl/en/tm-clubs/amstelveen
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Source: ExpatInfoHolland – Workshops & Training\nhttps://theartssociety.org/events/lecture-igniting-rainbow
+DTEND:20270412T230000Z
+LOCATION:Pastoral Centre
+DTSTART:20270412T220000Z
+SUMMARY:Igniting The Rainbow (LECTURE) — The Hague
+UID:b2b5ae79-1c97-4c54-a432-4488e3f96ab3@b2b5.org
+URL:https://theartssociety.org/events/lecture-igniting-rainbow
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Source: ExpatInfoHolland – Workshops & Training\nhttps://toastmasters.nl/en/tm-clubs/the-hague-university-toastmasters
+DTEND:20270106T000000Z
+LOCATION:The Hague University
+DTSTART:20270105T230000Z
+SUMMARY:The Hague University Toastmasters (MEETING) — The Hague
+UID:fc6d2d72-36e9-4270-9f2c-6894451e4f8c@fc6d.org
+URL:https://toastmasters.nl/en/tm-clubs/the-hague-university-toastmasters
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Source: ExpatInfoHolland – Workshops & Training\nhttps://toastmasters.nl/en/tm-clubs/breda-international-toastmasters
+DTEND:20270401T230000Z
+LOCATION:Lutheran Church
+DTSTART:20270401T220000Z
+SUMMARY:Breda International Toastmasters (MEETING) — Breda
+UID:2f51efbf-d9ca-4f4b-a3ad-e3f9b0bea837@2f51.org
+URL:https://toastmasters.nl/en/tm-clubs/breda-international-toastmasters
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Source: ExpatInfoHolland – Workshops & Training\nhttps://toastmasters.nl/en/tm-clubs/toastmasters-groningen
+DTEND:20270301T000000Z
+LOCATION:Lust Cafe
+DTSTART:20270228T230000Z
+SUMMARY:Toastmasters Groningen (MEETING) — Groningen
+UID:6faee6e0-3223-4a81-a37f-317f49001d48@6fae.org
+URL:https://toastmasters.nl/en/tm-clubs/toastmasters-groningen
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Source: ExpatInfoHolland – Workshops & Training\nhttps://boomchicago.nl/academy/improv-taster-class/
+DTEND:20270102T000000Z
+LOCATION:BOOM Chicago
+DTSTART:20270101T230000Z
+SUMMARY:Improv Taster Class (CLASS) — Amsterdam
+UID:a79b117e-981c-4b61-87ec-51eead3c2276@a79b.org
+URL:https://boomchicago.nl/academy/improv-taster-class/
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Source: ExpatInfoHolland – Workshops & Training\nhttps://theartssociety.org/events/lecture-overshadowed
@@ -25,7 +178,7 @@ DTEND:20270309T000000Z
 LOCATION:Pastoral Centre
 DTSTART:20270308T230000Z
 SUMMARY:The Overshadowed (LECTURE) — The Hague
-UID:7873827f-f719-4e00-8865-e1f24c068403@7873.org
+UID:49f43cb2-c262-4db7-8dce-1727aae02a59@49f4.org
 URL:https://theartssociety.org/events/lecture-overshadowed
 END:VEVENT
 BEGIN:VEVENT
@@ -34,89 +187,8 @@ DTEND:20270104T000000Z
 LOCATION:Blond Amsterdam
 DTSTART:20270103T230000Z
 SUMMARY:Paint Your Own Blond Amsterdam (WORKSHOP) — Amsterdam
-UID:d8d37cae-6ff2-4ac7-bb57-1c6f231da21c@d8d3.org
+UID:b9a7d262-a326-4a8d-b851-b3511b40ac3c@b9a7.org
 URL:https://blond-amsterdam.com/over-blond-amsterdam/workshops-en-winkel/
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Source: ExpatInfoHolland – Workshops & Training\nhttps://www.modeworkshops.nl/english/ongoing-sewing-classes
-DTEND:20270105T000000Z
-LOCATION:Tessuti Stoffen & Zo
-DTSTART:20270104T230000Z
-SUMMARY:Sewing Classes (CLASS) — The Hague
-UID:a1c31e15-f0b0-4839-b11c-61db41fd900f@a1c3.org
-URL:https://www.modeworkshops.nl/english/ongoing-sewing-classes
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Source: ExpatInfoHolland – Workshops & Training\nhttps://theartssociety.org/events/lecture-admiral-de-ruyter-admiral-europe
-DTEND:20270112T000000Z
-LOCATION:Pastoral Centre
-DTSTART:20270111T230000Z
-SUMMARY:Admiral De Ruiter: Admiral of Europe (LECTURE) — The Hague
-UID:e916f76f-9cfb-49ca-80a4-3db1c0cb86a4@e916.org
-URL:https://theartssociety.org/events/lecture-admiral-de-ruyter-admiral-europe
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Source: ExpatInfoHolland – Workshops & Training\nhttps://theartssociety.org/events/lecture-igniting-rainbow
-DTEND:20270412T230000Z
-LOCATION:Pastoral Centre
-DTSTART:20270412T220000Z
-SUMMARY:Igniting The Rainbow (LECTURE) — The Hague
-UID:f125128a-be2e-4498-ba69-884adb448940@f125.org
-URL:https://theartssociety.org/events/lecture-igniting-rainbow
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Source: ExpatInfoHolland – Workshops & Training\nhttps://boomchicago.nl/academy/improv-taster-class/
-DTEND:20270102T000000Z
-LOCATION:BOOM Chicago
-DTSTART:20270101T230000Z
-SUMMARY:Improv Taster Class (CLASS) — Amsterdam
-UID:1bd30508-f3be-46df-afaa-f0c8efb301ac@1bd3.org
-URL:https://boomchicago.nl/academy/improv-taster-class/
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Source: ExpatInfoHolland – Workshops & Training\nhttps://toastmasters.nl/en/tm-clubs/toastmasters-groningen
-DTEND:20270301T000000Z
-LOCATION:Lust Cafe
-DTSTART:20270228T230000Z
-SUMMARY:Toastmasters Groningen (MEETING) — Groningen
-UID:8edf68d4-f7ad-4c97-a901-93b5f5ac35e1@8edf.org
-URL:https://toastmasters.nl/en/tm-clubs/toastmasters-groningen
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Source: ExpatInfoHolland – Workshops & Training\nhttps://theartssociety.org/events/lecture-artists-illness-and-creativity
-DTEND:20270209T000000Z
-LOCATION:Pastoral Centre
-DTSTART:20270208T230000Z
-SUMMARY:Artist’s Illness and Creativity (LECTURE) — The Hague
-UID:9f777430-58c1-4ed7-96df-0953e28fe83e@9f77.org
-URL:https://theartssociety.org/events/lecture-artists-illness-and-creativity
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Source: ExpatInfoHolland – Workshops & Training\nhttps://toastmasters.nl/en/tm-clubs/rotterdam-toastmasters
-DTEND:20050401T230000Z
-LOCATION:Nivon
-DTSTART:20050401T220000Z
-SUMMARY:Rotterdam Toastmasters (MEETING) — Rotterdam
-UID:3abcd3bc-5b2d-419f-8bce-2162c8e9c733@3abc.org
-URL:https://toastmasters.nl/en/tm-clubs/rotterdam-toastmasters
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Source: ExpatInfoHolland – Workshops & Training\nhttps://www.heinendelftsblauw.com/workshops
-DTEND:20270103T000000Z
-LOCATION:Muntplein Hippolytusbuurt 3
-DTSTART:20270102T230000Z
-SUMMARY:Heinen Delft Blue: Paint Your Own Tile (WORKSHOP) — Amsterdam Delft
-UID:d5a3f7f0-e002-4664-bb69-6d2c6aefd52f@d5a3.org
-URL:https://www.heinendelftsblauw.com/workshops
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Source: ExpatInfoHolland – Workshops & Training\nhttps://toastmasters.nl/en/tm-clubs/lighttown-speakers
-DTEND:20270106T000000Z
-LOCATION:Dynamo
-DTSTART:20270105T230000Z
-SUMMARY:Lighttown Speakers – Toastmasters (MEETING) — Eindhoven
-UID:62b700b3-64fe-4ff7-9661-245113f07683@62b7.org
-URL:https://toastmasters.nl/en/tm-clubs/lighttown-speakers
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Source: ExpatInfoHolland – Workshops & Training\nhttps://toastmasters.nl/en/tm-clubs/toastmasters-of-the-hague
@@ -124,35 +196,8 @@ DTEND:20270301T000000Z
 LOCATION:Christus Triumfatorkerk
 DTSTART:20270228T230000Z
 SUMMARY:Toastmasters of The Hague (MEETING) — The Hague
-UID:6bb4c126-8781-4913-82f6-254d7f756f17@6bb4.org
+UID:204f7e4b-e9c6-4eda-adff-90f0a4375a27@204f.org
 URL:https://toastmasters.nl/en/tm-clubs/toastmasters-of-the-hague
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Source: ExpatInfoHolland – Workshops & Training\nhttps://toastmasters.nl/en/tm-clubs/the-hague-university-toastmasters
-DTEND:20270106T000000Z
-LOCATION:The Hague University
-DTSTART:20270105T230000Z
-SUMMARY:The Hague University Toastmasters (MEETING) — The Hague
-UID:b4bc7733-fe13-4f12-a2f8-bff4ad7caecf@b4bc.org
-URL:https://toastmasters.nl/en/tm-clubs/the-hague-university-toastmasters
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Source: ExpatInfoHolland – Workshops & Training\nhttps://theartssociety.org/events/lecture-cracking-glass
-DTEND:20270510T230000Z
-LOCATION:Pastoral Centre
-DTSTART:20270510T220000Z
-SUMMARY:Cracking Glass (LECTURE) — The Hague
-UID:a02ba773-6ff5-4a9b-b6be-ebfa9281eee8@a02b.org
-URL:https://theartssociety.org/events/lecture-cracking-glass
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Source: ExpatInfoHolland – Workshops & Training\nhttps://bijderoos.nl/webshop/bake-those-buns/
-DTEND:20270102T000000Z
-LOCATION:Bij de Roos
-DTSTART:20270101T230000Z
-SUMMARY:Bake Those Buns (WORKSHOP) — Delft
-UID:ca4ace7f-7c94-432d-8379-478e24a33964@ca4a.org
-URL:https://bijderoos.nl/webshop/bake-those-buns/
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Source: ExpatInfoHolland – Workshops & Training\nhttps://toastmasters.nl/en/tm-clubs/fusion-toastmasters
@@ -160,44 +205,17 @@ DTEND:20270401T230000Z
 LOCATION:Jordaan
 DTSTART:20270401T220000Z
 SUMMARY:Fusion Toastmasters (MEETING) — Amsterdam
-UID:98c5f5f6-cc03-4a2e-892c-06cbfcdb0402@98c5.org
+UID:6881f76d-c7cf-4724-b883-a7131aff1a42@6881.org
 URL:https://toastmasters.nl/en/tm-clubs/fusion-toastmasters
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Source: ExpatInfoHolland – Workshops & Training\nhttps://access-nl.org/volunteering-for-access/info-morning-dates/
-DTEND:20270202T000000Z
-LOCATION:ACCESS
-DTSTART:20270201T230000Z
-SUMMARY:(INFORMATION SESSION) — The Hague
-UID:66cc87fc-6145-4ce9-b342-650fd3520a49@66cc.org
-URL:https://access-nl.org/volunteering-for-access/info-morning-dates/
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Source: ExpatInfoHolland – Workshops & Training\nhttps://toastmasters.nl/en/tm-clubs/amstelveen
-DTEND:20270401T230000Z
-LOCATION:Stadsplein 99
-DTSTART:20270401T220000Z
-SUMMARY:Amstelveen Toastmasters (MEETING) — Amstelveen
-UID:9b38fc69-d538-46ca-adcb-2a5f59717fab@9b38.org
-URL:https://toastmasters.nl/en/tm-clubs/amstelveen
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Source: ExpatInfoHolland – Workshops & Training\nhttps://toastmasters.nl/en/tm-clubs/leiden-toastmasters
-DTEND:20270401T230000Z
-LOCATION:Dorpcentrum
-DTSTART:20270401T220000Z
-SUMMARY:Leiden Toastmasters (MEETING) — Oegstgeest
-UID:a7fb9cc3-940f-45b8-9edb-87081a87d95b@a7fb.org
-URL:https://toastmasters.nl/en/tm-clubs/leiden-toastmasters
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Source: ExpatInfoHolland – Workshops & Training\nhttps://access-nl.org/childbirth-courses/dates-locations/
-DTEND:20270101T000000Z
-LOCATION:Verloskundigen The Estate Landhuis in de Stad Funtazia
-DTSTART:20261231T230000Z
-SUMMARY:(CLASS / COURSE) — Amsterdam The Hague Utrecht Rotterdam
-UID:81097b92-4ce0-418f-8914-05792d36ee10@8109.org
-URL:https://access-nl.org/childbirth-courses/dates-locations/
+DESCRIPTION:Source: ExpatInfoHolland – Workshops & Training\nhttps://toastmasters.nl/en/tm-clubs/lighttown-speakers
+DTEND:20270106T000000Z
+LOCATION:Dynamo
+DTSTART:20270105T230000Z
+SUMMARY:Lighttown Speakers – Toastmasters (MEETING) — Eindhoven
+UID:1811a8ac-7376-4b92-87dc-81aaf8bf994d@1811.org
+URL:https://toastmasters.nl/en/tm-clubs/lighttown-speakers
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Source: ExpatInfoHolland – Workshops & Training\nhttps://toastmasters.nl/en/tm-clubs/toastmasters-maastricht
@@ -205,25 +223,7 @@ DTEND:20270401T230000Z
 LOCATION:Maastricht University
 DTSTART:20270401T220000Z
 SUMMARY:Toastmasters Maastricht (MEETING) — Maastricht
-UID:1c5f9965-8da1-409f-909f-91b82189a587@1c5f.org
+UID:03c87130-1912-460c-b9a6-a9b5411360b1@03c8.org
 URL:https://toastmasters.nl/en/tm-clubs/toastmasters-maastricht
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Source: ExpatInfoHolland – Workshops & Training\nhttps://tmclub.eu/portal.php?c=312
-DTEND:20270101T000000Z
-LOCATION:Florin
-DTSTART:20261231T230000Z
-SUMMARY:Utrecht Toastmasters (MEETING) — Utrecht
-UID:64aeabb6-3881-4ecc-98d3-f8c329792c85@64ae.org
-URL:https://tmclub.eu/portal.php?c=312
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Source: ExpatInfoHolland – Workshops & Training\nhttps://toastmasters.nl/en/tm-clubs/amsterdam-toastmasters-club
-DTEND:20270401T230000Z
-LOCATION:Amsterdam
-DTSTART:20270401T220000Z
-SUMMARY:Amsterdam Toastmasters (MEETING) — Amsterdam
-UID:40d305b4-7285-4188-b3dc-24fe66dc8b5f@40d3.org
-URL:https://toastmasters.nl/en/tm-clubs/amsterdam-toastmasters-club
 END:VEVENT
 END:VCALENDAR
